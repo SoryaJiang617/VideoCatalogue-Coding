@@ -1,4 +1,4 @@
-# 🎬 Video Catalogue
+# Video Catalogue
 
 A lightweight ASP.NET Core MVC application that allows users to upload,
 browse and play MP4 videos directly in the browser.
@@ -14,7 +14,7 @@ This project was built as a backend-focused coding challenge demonstrating:
 
 ---
 
-## ✨ Overview
+## Overview
 
 The application stores uploaded videos locally and exposes a simple
 catalogue interface where users can immediately stream uploaded content.
@@ -27,7 +27,7 @@ Key goals of this implementation:
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 
 Controller → Service Layer → File System
@@ -47,7 +47,7 @@ Global Exception Middleware
 
 ---
 
-## ⚙️ Technology
+## Technology
 
 - **ASP.NET Core MVC (.NET 8)**
 - Razor Views
@@ -58,7 +58,7 @@ Global Exception Middleware
 
 ---
 
-## 🚀 Features
+## Features
 
 - Multiple MP4 upload
 - Extension & size validation
@@ -72,7 +72,7 @@ Global Exception Middleware
 
 ---
 
-## 🧱 Project Layout
+## Project Layout
 
 
 VideoCatalogue
@@ -89,12 +89,12 @@ VideoCatalogue.Tests xUnit test project
 
 ---
 
-## 🛠 Running Locally
+## Running Locally
 
 Clone repository:
 
 
-git clone https://github.com/SoryaJiang617/VideoCatalogue.git
+git clone https://github.com/SoryaJiang617/VideoCatalogue-Coding.git
 
 cd VideoCatalogue
 
@@ -120,7 +120,7 @@ dotnet test
 
 ---
 
-## 🧾 Logging & Error Handling
+## Logging & Error Handling
 
 - Global exception middleware
 - Centralised error responses
@@ -129,7 +129,7 @@ dotnet test
 
 ---
 
-## 📌 Notes
+## Notes
 
 - Only `.mp4` files are accepted
 - Uploaded files are excluded from source control
