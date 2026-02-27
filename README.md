@@ -1,62 +1,136 @@
-# VideoCatalogue (ASP.NET Core MVC + xUnit Tests)
+# 🎬 Video Catalogue
 
-This is a small Video Catalogue web application where users can upload mp4 files
-and then view them in the browser with a built–in player UI.  
-I built this project based on the challenge requirement to demonstrate my .NET,
-MVC pattern understanding, file handling and basic testing ability.
+A lightweight ASP.NET Core MVC application that allows users to upload,
+browse and play MP4 videos directly in the browser.
 
----
+This project was built as a backend-focused coding challenge demonstrating:
 
-## Tech Stack
-
-| Area | Technology |
-|---|---|
-| Backend | ASP.NET Core Web MVC (.NET 8) |
-| Views | Razor Pages |
-| File Storage | Local `/media` folder mapped via `StaticFileOptions` |
-| Testing | xUnit + Integration Tests |
-| Styling | Bootstrap basic layout |
+- Clean ASP.NET Core architecture
+- Service layer separation
+- File handling & validation
+- Global error handling
+- Structured logging
+- Automated testing
 
 ---
 
-## Features Implemented
+## ✨ Overview
 
-- Upload multiple `.mp4` files at once
-- Store files locally under `/media`
-- List available videos in a table with file size
-- Click row → load and play video immediately
-- Simple search box (filter by file name)
-- Pagination (improves UX when many files)
-- Delete single video or delete all
-- xUnit tests included
+The application stores uploaded videos locally and exposes a simple
+catalogue interface where users can immediately stream uploaded content.
 
-I tried to keep the UI simple and clean, and focus more on correct behaviour and structure.
+Key goals of this implementation:
+
+- keep UI minimal
+- prioritise backend correctness
+- demonstrate production-style structure
 
 ---
 
-## Project Structure
+## 🏗 Architecture
 
-VideoCatalogue.sln
+
+Controller → Service Layer → File System
+↓
+Validation + Logging
+↓
+Global Exception Middleware
+
+
+**Design principles**
+
+- Thin Controllers
+- Business logic isolated in Services
+- Dependency Injection everywhere
+- Centralised error handling
+- Testable components
+
+---
+
+## ⚙️ Technology
+
+- **ASP.NET Core MVC (.NET 8)**
+- Razor Views
+- Built-in Dependency Injection
+- ILogger structured logging
+- xUnit testing framework
+- Bootstrap UI
+
+---
+
+## 🚀 Features
+
+- Multiple MP4 upload
+- Extension & size validation
+- Video catalogue listing
+- Instant browser playback
+- Search filtering
+- Pagination support
+- Delete single video
+- Delete all videos
+- Integration & unit tests
+
+---
+
+## 🧱 Project Layout
+
+
+VideoCatalogue
 │
-├── VideoCatalogue/ # Main ASP.NET Core MVC project
-│ ├── Controllers/
-│ ├── Views/
-│ ├── wwwroot/media/ # Uploaded video storage
-│ └── appsettings.json
-│
-└── VideoCatalogue.Tests/ # xUnit test project
+├── Controllers HTTP endpoints
+├── Services Business logic
+├── Middleware Global exception handling
+├── Models Domain models & validators
+├── Views Razor UI
+└── media Local video storage (ignored by git)
+
+VideoCatalogue.Tests xUnit test project
+
 
 ---
 
-```bash
+## 🛠 Running Locally
+
+Clone repository:
+
+
 git clone https://github.com/SoryaJiang617/VideoCatalogue.git
+
 cd VideoCatalogue
+
+
+Run application:
+
+
 dotnet run --project VideoCatalogue
-Then open the URL printed in console (e.g. http://localhost:7215 — port may vary).
 
-You can start uploading and playing videos immediately.
 
-Run Automated Tests
+Open browser:
+
+
+http://localhost:7215
+
+
+Run tests:
+
+
 cd VideoCatalogue.Tests
 dotnet test
 
+
+---
+
+## 🧾 Logging & Error Handling
+
+- Global exception middleware
+- Centralised error responses
+- Structured logging via `ILogger`
+- File operations fully logged
+
+---
+
+## 📌 Notes
+
+- Only `.mp4` files are accepted
+- Uploaded files are excluded from source control
+- Focus is backend architecture rather than UI design
